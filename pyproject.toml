@@ -1,0 +1,6 @@
+[tool.basedpyright]
+typeCheckingMode = "basic"
+reportAny = false
+reportUnknownVariableType = false
+reportUnknownMemberType = false
+reportUnknownArgumentType = false
