@@ -12,7 +12,7 @@ A small, reliable Cloudflare DDNS updater that avoids common issues with incorre
 - Updates only when the IP changes
 - Minimal Python implementation
 - Works with Docker and Docker Compose
-- Access through ghcr or [docker hub](https://hub.docker.com/repository/docker/dockerparth12/ddns-updater/general)
+- Access through **ghcr** or [docker hub](https://hub.docker.com/repository/docker/dockerparth12/ddns-updater/general)
 
 ---
 
